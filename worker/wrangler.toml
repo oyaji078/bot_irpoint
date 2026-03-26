@@ -1,0 +1,13 @@
+name = "irpoint-sales-worker"
+main = "src/index.js"
+compatibility_date = "2026-02-01"
+
+[durable_objects]
+bindings = [{ name = "NOTIFIER", class_name = "Notifier" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Notifier"]
+
+[triggers]
+crons = ["* * * * *"]

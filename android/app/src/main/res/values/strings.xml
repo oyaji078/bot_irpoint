@@ -1,0 +1,14 @@
+<resources>
+  <string name="app_name">IRPoint Admin</string>
+  <string name="fcm_topic">irpoint-admin</string>
+  <string name="api_base_url"></string>
+  <string name="api_key"></string>
+  <string name="channel_name">IRPoint Alerts</string>
+  <string name="channel_desc">Notifikasi transaksi IRPoint</string>
+  <string name="ack_hint">Kode unik (4 digit) atau ID</string>
+  <string name="ack_by_hint">Ack oleh (opsional)</string>
+  <string name="ack_button">Ack Transaksi</string>
+  <string name="ack_success">Ack berhasil</string>
+  <string name="ack_failed">Ack gagal</string>
+  <string name="ack_missing">API URL belum diisi</string>
+</resources>
